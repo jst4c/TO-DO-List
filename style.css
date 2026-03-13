@@ -1,0 +1,92 @@
+:root{
+    color-scheme: dark light;
+    font-family: Arial, Helvetica, sans-serif;   
+}
+h1{
+    font-size: 50px;
+}
+.container{
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+  
+}
+#btnAgregar{
+    padding: 20px 10px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    font-size: 24px;
+    &:hover{
+        background-color: rgb(53, 200, 200);
+    }
+}
+#nuevaTarea{
+    padding: 30px; font-size: 30px;
+    border-radius: 10px;
+    border: none;
+
+}
+.form{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.listatareas{
+    direction: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    
+    
+    h2{
+        color: rgb(204, 65, 65);
+        font-size: xx-large;
+        text-decoration: underline;
+        cursor: default;
+
+    }
+}
+#listaTareas{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+  
+    gap: 30px;
+    li{
+        border: 1px solid;
+        padding: 30px 30px;
+        border-radius: 10px;
+        max-width: 50%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+       
+        transition: all .5s;
+        &:hover{
+            border: 1px solid red;
+            box-shadow: 1px 1px  10px red;
+        }
+    }
+}
+
+.btnEliminar{
+    padding: 20px;
+    border: none;
+    border-radius: 5px;
+    transition: all .7s;
+    &:hover{
+        background-color: red;
+    }
+}
+
+#currentMsg{
+    color: lightblue;
+    font-size: 25px;
+    
+}
+#okay{
+    color: greenyellow;
+}
